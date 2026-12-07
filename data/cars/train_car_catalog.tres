@@ -1,0 +1,143 @@
+[gd_resource type="Resource" script_class="TrainCarCatalog" load_steps=18 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/train_car_catalog.gd" id="1_catalog"]
+[ext_resource type="Script" path="res://scripts/data/train_car_data.gd" id="2_car"]
+
+[sub_resource type="Resource" id="Engine_Ironclad"]
+script = ExtResource("2_car")
+id = &"engine_ironclad"
+display_name = "Ironclad Engine"
+category = &"locomotive"
+description = "A dependable lead engine made for long hauls."
+visual_color = Color(0.66, 0.34, 0.22, 1)
+ability_ids = Array[StringName]([&"piston_shot", &"boiler_vent"])
+
+[sub_resource type="Resource" id="Engine_Switcher"]
+script = ExtResource("2_car")
+id = &"engine_switcher"
+display_name = "Switchyard Engine"
+category = &"locomotive"
+description = "A compact engine with a nimble profile."
+visual_color = Color(0.76, 0.43, 0.28, 1)
+ability_ids = Array[StringName]([&"switchyard_dash", &"reserve_pressure"])
+
+[sub_resource type="Resource" id="Engine_Ember"]
+script = ExtResource("2_car")
+id = &"engine_ember"
+display_name = "Ember Boiler"
+category = &"locomotive"
+description = "A bright boiler car built to lead the consist."
+visual_color = Color(0.59, 0.27, 0.20, 1)
+ability_ids = Array[StringName]([&"furnace_blast", &"hot_pressure"])
+
+[sub_resource type="Resource" id="Offense_Cannon"]
+script = ExtResource("2_car")
+id = &"offense_cannon"
+display_name = "Cannon Flatcar"
+category = &"offensive"
+description = "A reinforced platform carrying a heavy cannon."
+visual_color = Color(0.72, 0.31, 0.27, 1)
+ability_ids = Array[StringName]([&"cannon_fire", &"heavy_shell"])
+
+[sub_resource type="Resource" id="Offense_Sharpshooter"]
+script = ExtResource("2_car")
+id = &"offense_sharpshooter"
+display_name = "Sharpshooter Coach"
+category = &"offensive"
+description = "A lookout coach with a clear line of sight."
+visual_color = Color(0.79, 0.40, 0.34, 1)
+ability_ids = Array[StringName]([&"pinpoint_shot", &"suppressive_fire"])
+
+[sub_resource type="Resource" id="Offense_Ram"]
+script = ExtResource("2_car")
+id = &"offense_ram"
+display_name = "Ramming Tender"
+category = &"offensive"
+description = "A rugged front car with a reinforced prow."
+visual_color = Color(0.61, 0.23, 0.24, 1)
+ability_ids = Array[StringName]([&"ram_strike", &"breach_charge"])
+
+[sub_resource type="Resource" id="Defense_Bulwark"]
+script = ExtResource("2_car")
+id = &"defense_bulwark"
+display_name = "Bulwark Car"
+category = &"defensive"
+description = "An armored car enclosed in thick steel plates."
+visual_color = Color(0.25, 0.50, 0.66, 1)
+ability_ids = Array[StringName]([&"reinforce", &"bumper_ram"])
+
+[sub_resource type="Resource" id="Defense_Shield"]
+script = ExtResource("2_car")
+id = &"defense_shield"
+display_name = "Shield Wagon"
+category = &"defensive"
+description = "A broad wagon covered with protective panels."
+visual_color = Color(0.33, 0.58, 0.72, 1)
+ability_ids = Array[StringName]([&"shield_bash", &"covering_plates"])
+
+[sub_resource type="Resource" id="Defense_Bastion"]
+script = ExtResource("2_car")
+id = &"defense_bastion"
+display_name = "Bastion Coach"
+category = &"defensive"
+description = "A stout passenger coach with barred windows."
+visual_color = Color(0.21, 0.42, 0.57, 1)
+ability_ids = Array[StringName]([&"bastion_bash", &"hold_the_line"])
+
+[sub_resource type="Resource" id="Utility_Cargo"]
+script = ExtResource("2_car")
+id = &"utility_cargo"
+display_name = "Cargo Hauler"
+category = &"utility"
+description = "A versatile freight car with ample storage."
+visual_color = Color(0.34, 0.58, 0.40, 1)
+ability_ids = Array[StringName]([&"salvage_steam", &"cargo_hook"])
+
+[sub_resource type="Resource" id="Utility_Cistern"]
+script = ExtResource("2_car")
+id = &"utility_cistern"
+display_name = "Water Cistern"
+category = &"utility"
+description = "A sealed tank car for carrying essential supplies."
+visual_color = Color(0.43, 0.67, 0.47, 1)
+ability_ids = Array[StringName]([&"cistern_release", &"pressure_siphon"])
+
+[sub_resource type="Resource" id="Utility_Workshop"]
+script = ExtResource("2_car")
+id = &"utility_workshop"
+display_name = "Tool Workshop"
+category = &"utility"
+description = "A mobile workshop packed with useful equipment."
+visual_color = Color(0.26, 0.48, 0.34, 1)
+ability_ids = Array[StringName]([&"tune_boiler", &"tool_toss"])
+
+[sub_resource type="Resource" id="Support_Medic"]
+script = ExtResource("2_car")
+id = &"support_medic"
+display_name = "Medic Coach"
+category = &"support"
+description = "A quiet carriage set aside for recovery and care."
+visual_color = Color(0.63, 0.52, 0.76, 1)
+ability_ids = Array[StringName]([&"gentle_repair", &"medics_needle"])
+
+[sub_resource type="Resource" id="Support_Repair"]
+script = ExtResource("2_car")
+id = &"support_repair"
+display_name = "Repair Tender"
+category = &"support"
+description = "A service car stocked with replacement parts."
+visual_color = Color(0.72, 0.61, 0.84, 1)
+ability_ids = Array[StringName]([&"spare_parts_toss", &"major_repair"])
+
+[sub_resource type="Resource" id="Support_Galley"]
+script = ExtResource("2_car")
+id = &"support_galley"
+display_name = "Galley Car"
+category = &"support"
+description = "A warm galley carriage for the crew."
+visual_color = Color(0.52, 0.41, 0.65, 1)
+ability_ids = Array[StringName]([&"galley_break", &"pan_toss"])
+
+[resource]
+script = ExtResource("1_catalog")
+cars = Array[ExtResource("2_car")]([SubResource("Engine_Ironclad"), SubResource("Engine_Switcher"), SubResource("Engine_Ember"), SubResource("Offense_Cannon"), SubResource("Offense_Sharpshooter"), SubResource("Offense_Ram"), SubResource("Defense_Bulwark"), SubResource("Defense_Shield"), SubResource("Defense_Bastion"), SubResource("Utility_Cargo"), SubResource("Utility_Cistern"), SubResource("Utility_Workshop"), SubResource("Support_Medic"), SubResource("Support_Repair"), SubResource("Support_Galley")])

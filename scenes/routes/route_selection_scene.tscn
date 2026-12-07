@@ -1,0 +1,93 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/routes/route_selection_controller.gd" id="1_controller"]
+[ext_resource type="Script" path="res://scripts/routes/route_selection_screen.gd" id="2_screen"]
+
+[node name="RouteSelectionScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_controller")
+
+[node name="RouteSelectionScreen" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_screen")
+
+[node name="Background" type="ColorRect" parent="RouteSelectionScreen"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.06, 0.075, 0.1, 1)
+
+[node name="Margin" type="MarginContainer" parent="RouteSelectionScreen"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 22
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 22
+
+[node name="Layout" type="VBoxContainer" parent="RouteSelectionScreen/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Header" type="HBoxContainer" parent="RouteSelectionScreen/Margin/Layout"]
+layout_mode = 2
+
+[node name="MainMenuButton" type="Button" parent="RouteSelectionScreen/Margin/Layout/Header"]
+custom_minimum_size = Vector2(160, 44)
+layout_mode = 2
+text = "← Main Menu"
+
+[node name="Title" type="Label" parent="RouteSelectionScreen/Margin/Layout/Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.91, 0.83, 0.61, 1)
+theme_override_font_sizes/font_size = 32
+text = "Choose Your Route"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="JunctionNumber" type="Label" parent="RouteSelectionScreen/Margin/Layout/Header"]
+custom_minimum_size = Vector2(160, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.75, 0.82, 0.88, 1)
+theme_override_font_sizes/font_size = 18
+text = "JUNCTION 1"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Instructions" type="Label" parent="RouteSelectionScreen/Margin/Layout"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.76, 0.78, 0.81, 1)
+text = "Choose one railway stretch. Each route contains two encounters, and your assembled train will continue with you."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="RouteCards" type="HBoxContainer" parent="RouteSelectionScreen/Margin/Layout"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 18
+
+[node name="Footer" type="Label" parent="RouteSelectionScreen/Margin/Layout"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.58, 0.63, 0.67, 1)
+text = "Route choices repeat at each junction in this prototype."
+horizontal_alignment = 1
+
+[connection signal="pressed" from="RouteSelectionScreen/Margin/Layout/Header/MainMenuButton" to="RouteSelectionScreen" method="_on_main_menu_pressed"]

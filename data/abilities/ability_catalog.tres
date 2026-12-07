@@ -1,0 +1,280 @@
+[gd_resource type="Resource" script_class="AbilityCatalog" load_steps=33 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_catalog.gd" id="1_catalog"]
+[ext_resource type="Script" path="res://scripts/data/ability_data.gd" id="2_ability"]
+
+[sub_resource type="Resource" id="PistonShot"]
+script = ExtResource("2_ability")
+id = &"piston_shot"
+display_name = "Piston Shot"
+description = "Deal 4 damage."
+effect = 0
+value = 4
+steam_cost = 1
+
+[sub_resource type="Resource" id="BoilerVent"]
+script = ExtResource("2_ability")
+id = &"boiler_vent"
+display_name = "Boiler Vent"
+description = "Generate 2 steam."
+effect = 3
+value = 2
+steam_cost = 0
+
+[sub_resource type="Resource" id="SwitchyardDash"]
+script = ExtResource("2_ability")
+id = &"switchyard_dash"
+display_name = "Switchyard Dash"
+description = "Deal 3 damage."
+effect = 0
+value = 3
+steam_cost = 1
+
+[sub_resource type="Resource" id="ReservePressure"]
+script = ExtResource("2_ability")
+id = &"reserve_pressure"
+display_name = "Reserve Pressure"
+description = "Generate 3 steam."
+effect = 3
+value = 3
+steam_cost = 1
+
+[sub_resource type="Resource" id="FurnaceBlast"]
+script = ExtResource("2_ability")
+id = &"furnace_blast"
+display_name = "Furnace Blast"
+description = "Deal 6 damage."
+effect = 0
+value = 6
+steam_cost = 2
+
+[sub_resource type="Resource" id="HotPressure"]
+script = ExtResource("2_ability")
+id = &"hot_pressure"
+display_name = "Hot Pressure"
+description = "Gain 3 steam; take 2 damage."
+effect = 5
+value = 3
+secondary_value = 2
+steam_cost = 0
+
+[sub_resource type="Resource" id="CannonFire"]
+script = ExtResource("2_ability")
+id = &"cannon_fire"
+display_name = "Fire"
+description = "Deal 4 damage."
+effect = 0
+value = 4
+steam_cost = 1
+
+[sub_resource type="Resource" id="HeavyShell"]
+script = ExtResource("2_ability")
+id = &"heavy_shell"
+display_name = "Heavy Shot"
+description = "Deal 8 damage."
+effect = 0
+value = 8
+steam_cost = 3
+
+[sub_resource type="Resource" id="PinpointShot"]
+script = ExtResource("2_ability")
+id = &"pinpoint_shot"
+display_name = "Pinpoint Shot"
+description = "Deal 6 damage."
+effect = 0
+value = 6
+steam_cost = 2
+
+[sub_resource type="Resource" id="SuppressiveFire"]
+script = ExtResource("2_ability")
+id = &"suppressive_fire"
+display_name = "Suppressive Fire"
+description = "Deal 3 damage."
+effect = 0
+value = 3
+steam_cost = 2
+
+[sub_resource type="Resource" id="RamStrike"]
+script = ExtResource("2_ability")
+id = &"ram_strike"
+display_name = "Ram Strike"
+description = "Deal 5 damage."
+effect = 0
+value = 5
+steam_cost = 1
+
+[sub_resource type="Resource" id="BreachCharge"]
+script = ExtResource("2_ability")
+id = &"breach_charge"
+display_name = "Breach Charge"
+description = "Deal 8 damage."
+effect = 0
+value = 8
+steam_cost = 3
+
+[sub_resource type="Resource" id="Reinforce"]
+script = ExtResource("2_ability")
+id = &"reinforce"
+display_name = "Reinforce"
+description = "Gain 4 armor."
+effect = 1
+value = 4
+steam_cost = 1
+
+[sub_resource type="Resource" id="Fortify"]
+script = ExtResource("2_ability")
+id = &"bumper_ram"
+display_name = "Bumper Ram"
+description = "Deal 5 damage."
+effect = 0
+value = 5
+steam_cost = 2
+
+[sub_resource type="Resource" id="ShieldWall"]
+script = ExtResource("2_ability")
+id = &"shield_bash"
+display_name = "Shield Bash"
+description = "Deal 3 damage."
+effect = 0
+value = 3
+steam_cost = 1
+
+[sub_resource type="Resource" id="CoveringPlates"]
+script = ExtResource("2_ability")
+id = &"covering_plates"
+display_name = "Covering Plates"
+description = "Gain 6 armor."
+effect = 1
+value = 6
+steam_cost = 2
+
+[sub_resource type="Resource" id="BastionBrace"]
+script = ExtResource("2_ability")
+id = &"bastion_bash"
+display_name = "Bastion Bash"
+description = "Deal 3 damage."
+effect = 0
+value = 3
+steam_cost = 1
+
+[sub_resource type="Resource" id="HoldTheLine"]
+script = ExtResource("2_ability")
+id = &"hold_the_line"
+display_name = "Hold the Line"
+description = "Gain 9 armor."
+effect = 1
+value = 9
+steam_cost = 3
+
+[sub_resource type="Resource" id="SalvageSteam"]
+script = ExtResource("2_ability")
+id = &"salvage_steam"
+display_name = "Salvage Steam"
+description = "Generate 2 steam."
+effect = 3
+value = 2
+steam_cost = 0
+
+[sub_resource type="Resource" id="EmergencyCache"]
+script = ExtResource("2_ability")
+id = &"cargo_hook"
+display_name = "Cargo Hook"
+description = "Deal 3 damage."
+effect = 0
+value = 3
+steam_cost = 1
+
+[sub_resource type="Resource" id="CisternRelease"]
+script = ExtResource("2_ability")
+id = &"cistern_release"
+display_name = "Cistern Release"
+description = "Generate 3 steam."
+effect = 3
+value = 3
+steam_cost = 0
+
+[sub_resource type="Resource" id="PressureSiphon"]
+script = ExtResource("2_ability")
+id = &"pressure_siphon"
+display_name = "Pressure Siphon"
+description = "Gain 4 steam; take 2 damage."
+effect = 5
+value = 4
+secondary_value = 2
+steam_cost = 0
+
+[sub_resource type="Resource" id="TuneBoiler"]
+script = ExtResource("2_ability")
+id = &"tune_boiler"
+display_name = "Tune Boiler"
+description = "Generate 2 steam."
+effect = 3
+value = 2
+steam_cost = 0
+
+[sub_resource type="Resource" id="PatchPlating"]
+script = ExtResource("2_ability")
+id = &"tool_toss"
+display_name = "Tool Toss"
+description = "Deal 3 damage."
+effect = 0
+value = 3
+steam_cost = 1
+
+[sub_resource type="Resource" id="GentleRepair"]
+script = ExtResource("2_ability")
+id = &"gentle_repair"
+display_name = "Gentle Repair"
+description = "Restore 4 health."
+effect = 2
+value = 4
+steam_cost = 2
+
+[sub_resource type="Resource" id="MedicRoutine"]
+script = ExtResource("2_ability")
+id = &"medics_needle"
+display_name = "Needle Jab"
+description = "Deal 2 damage."
+effect = 0
+value = 2
+steam_cost = 0
+
+[sub_resource type="Resource" id="FieldRepair"]
+script = ExtResource("2_ability")
+id = &"spare_parts_toss"
+display_name = "Spare Parts Toss"
+description = "Deal 3 damage."
+effect = 0
+value = 3
+steam_cost = 1
+
+[sub_resource type="Resource" id="MajorRepair"]
+script = ExtResource("2_ability")
+id = &"major_repair"
+display_name = "Major Repair"
+description = "Restore 7 health."
+effect = 2
+value = 7
+steam_cost = 3
+
+[sub_resource type="Resource" id="GalleyBreak"]
+script = ExtResource("2_ability")
+id = &"galley_break"
+display_name = "Galley Break"
+description = "Restore 3 health."
+effect = 2
+value = 3
+steam_cost = 1
+
+[sub_resource type="Resource" id="CrewRations"]
+script = ExtResource("2_ability")
+id = &"pan_toss"
+display_name = "Pan Toss"
+description = "Deal 2 damage."
+effect = 0
+value = 2
+steam_cost = 0
+
+[resource]
+script = ExtResource("1_catalog")
+abilities = Array[ExtResource("2_ability")]([SubResource("PistonShot"), SubResource("BoilerVent"), SubResource("SwitchyardDash"), SubResource("ReservePressure"), SubResource("FurnaceBlast"), SubResource("HotPressure"), SubResource("CannonFire"), SubResource("HeavyShell"), SubResource("PinpointShot"), SubResource("SuppressiveFire"), SubResource("RamStrike"), SubResource("BreachCharge"), SubResource("Reinforce"), SubResource("Fortify"), SubResource("ShieldWall"), SubResource("CoveringPlates"), SubResource("BastionBrace"), SubResource("HoldTheLine"), SubResource("SalvageSteam"), SubResource("EmergencyCache"), SubResource("CisternRelease"), SubResource("PressureSiphon"), SubResource("TuneBoiler"), SubResource("PatchPlating"), SubResource("GentleRepair"), SubResource("MedicRoutine"), SubResource("FieldRepair"), SubResource("MajorRepair"), SubResource("GalleyBreak"), SubResource("CrewRations")])

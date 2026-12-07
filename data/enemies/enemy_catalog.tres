@@ -1,0 +1,92 @@
+[gd_resource type="Resource" script_class="EnemyCatalog" load_steps=14 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/enemy_catalog.gd" id="1_catalog"]
+[ext_resource type="Script" path="res://scripts/data/enemy_data.gd" id="2_enemy"]
+[ext_resource type="Script" path="res://scripts/data/enemy_intent_data.gd" id="3_intent"]
+
+[sub_resource type="Resource" id="RaiderSwing"]
+script = ExtResource("3_intent")
+id = &"raider_swing"
+display_name = "Rusty Swing"
+description = "Deal damage"
+effect = 0
+
+[sub_resource type="Resource" id="RaiderLunge"]
+script = ExtResource("3_intent")
+id = &"raider_lunge"
+display_name = "Wild Lunge"
+description = "Deal heavy damage"
+effect = 0
+value = 7
+
+[sub_resource type="Resource" id="GuardStrike"]
+script = ExtResource("3_intent")
+id = &"guard_strike"
+display_name = "Guard's Hammer"
+description = "Deal damage"
+effect = 0
+
+[sub_resource type="Resource" id="GuardCrush"]
+script = ExtResource("3_intent")
+id = &"guard_crush"
+display_name = "Crushing Blow"
+description = "Deal crushing damage"
+effect = 0
+value = 12
+
+[sub_resource type="Resource" id="DisruptorBolt"]
+script = ExtResource("3_intent")
+id = &"disruptor_bolt"
+display_name = "Static Bolt"
+description = "Deal damage"
+effect = 0
+
+[sub_resource type="Resource" id="SteamSiphon"]
+script = ExtResource("3_intent")
+id = &"steam_siphon"
+display_name = "Steam Siphon"
+description = "Drain steam"
+effect = 1
+value = 2
+
+[sub_resource type="Resource" id="ArmorScramble"]
+script = ExtResource("3_intent")
+id = &"armor_scramble"
+display_name = "Armor Scrambler"
+description = "Remove armor"
+effect = 2
+
+[sub_resource type="Resource" id="Raider"]
+script = ExtResource("2_enemy")
+id = &"raider"
+display_name = "Raider"
+description = "A quick attacker with a rough-edged strike."
+max_health = 18
+attack_damage = 5
+visual_color = Color(0.69, 0.31, 0.24, 1)
+intent_ids = Array[StringName]([&"raider_swing", &"raider_lunge"])
+
+[sub_resource type="Resource" id="HeavyGuard"]
+script = ExtResource("2_enemy")
+id = &"heavy_guard"
+display_name = "Heavy Guard"
+description = "A slow, armored foe that hits hard."
+max_health = 28
+attack_damage = 8
+visual_color = Color(0.42, 0.47, 0.57, 1)
+intent_ids = Array[StringName]([&"guard_strike", &"guard_crush"])
+
+[sub_resource type="Resource" id="Disruptor"]
+script = ExtResource("2_enemy")
+id = &"disruptor"
+display_name = "Disruptor"
+description = "A resource saboteur that interferes with the train."
+max_health = 21
+attack_damage = 4
+visual_color = Color(0.55, 0.35, 0.69, 1)
+intent_ids = Array[StringName]([&"disruptor_bolt", &"steam_siphon", &"armor_scramble"])
+
+[resource]
+script = ExtResource("1_catalog")
+enemies = Array[ExtResource("2_enemy")]([SubResource("Raider"), SubResource("HeavyGuard"), SubResource("Disruptor")])
+intents = Array[ExtResource("3_intent")]([SubResource("RaiderSwing"), SubResource("RaiderLunge"), SubResource("GuardStrike"), SubResource("GuardCrush"), SubResource("DisruptorBolt"), SubResource("SteamSiphon"), SubResource("ArmorScramble")])

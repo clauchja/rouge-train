@@ -1,0 +1,89 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/routes/route_complete_controller.gd" id="1_controller"]
+[ext_resource type="Script" path="res://scripts/routes/route_complete_screen.gd" id="2_screen"]
+
+[node name="RouteCompleteScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_controller")
+
+[node name="RouteCompleteScreen" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_screen")
+
+[node name="Background" type="ColorRect" parent="RouteCompleteScreen"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.06, 0.075, 0.1, 1)
+
+[node name="Margin" type="MarginContainer" parent="RouteCompleteScreen"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 80
+theme_override_constants/margin_top = 80
+theme_override_constants/margin_right = 80
+theme_override_constants/margin_bottom = 80
+
+[node name="Layout" type="VBoxContainer" parent="RouteCompleteScreen/Margin"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 18
+
+[node name="Title" type="Label" parent="RouteCompleteScreen/Margin/Layout"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.91, 0.83, 0.61, 1)
+theme_override_font_sizes/font_size = 40
+text = "Route Complete"
+horizontal_alignment = 1
+
+[node name="RouteName" type="Label" parent="RouteCompleteScreen/Margin/Layout"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.79, 0.84, 0.88, 1)
+theme_override_font_sizes/font_size = 28
+text = "Route Name"
+horizontal_alignment = 1
+
+[node name="Message" type="Label" parent="RouteCompleteScreen/Margin/Layout"]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.75, 0.78, 0.81, 1)
+text = "Both encounters cleared."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Actions" type="HBoxContainer" parent="RouteCompleteScreen/Margin/Layout"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 16
+
+[node name="NextJunctionButton" type="Button" parent="RouteCompleteScreen/Margin/Layout/Actions"]
+custom_minimum_size = Vector2(260, 52)
+layout_mode = 2
+text = "Proceed to Junction 2"
+
+[node name="MainMenuButton" type="Button" parent="RouteCompleteScreen/Margin/Layout/Actions"]
+custom_minimum_size = Vector2(180, 52)
+layout_mode = 2
+text = "Main Menu"
+
+[connection signal="pressed" from="RouteCompleteScreen/Margin/Layout/Actions/NextJunctionButton" to="RouteCompleteScreen" method="_on_next_junction_pressed"]
+[connection signal="pressed" from="RouteCompleteScreen/Margin/Layout/Actions/MainMenuButton" to="RouteCompleteScreen" method="_on_menu_pressed"]

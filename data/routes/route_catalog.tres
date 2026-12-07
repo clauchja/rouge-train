@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="RouteCatalog" load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/route_catalog.gd" id="1_catalog"]
+[ext_resource type="Script" path="res://scripts/data/route_data.gd" id="2_route"]
+
+[sub_resource type="Resource" id="RaiderTerritory"]
+script = ExtResource("2_route")
+id = &"raider_territory"
+display_name = "Raider Territory"
+difficulty = &"easy"
+enemy_focus = "Offensive pressure"
+description = "A dangerous stretch of railway controlled by raiders. Expect frequent attacks and straightforward enemies."
+encounter_enemy_ids = Array[StringName]([&"raider", &"raider"])
+visual_color = Color(0.72, 0.35, 0.25, 1)
+
+[sub_resource type="Resource" id="FortifiedCheckpoint"]
+script = ExtResource("2_route")
+id = &"fortified_checkpoint"
+display_name = "Fortified Checkpoint"
+difficulty = &"medium"
+enemy_focus = "Defensive endurance"
+description = "A heavily defended railway checkpoint. Expect powerful attacks and enemies that test your armor and ability to survive."
+encounter_enemy_ids = Array[StringName]([&"heavy_guard", &"heavy_guard"])
+visual_color = Color(0.35, 0.52, 0.68, 1)
+
+[sub_resource type="Resource" id="SignalDisruption"]
+script = ExtResource("2_route")
+id = &"signal_disruption"
+display_name = "Signal Disruption"
+difficulty = &"medium"
+enemy_focus = "Resource management"
+description = "A section of railway affected by hostile signal technology. Expect enemies that interfere with your resources and defenses."
+encounter_enemy_ids = Array[StringName]([&"disruptor", &"disruptor"])
+visual_color = Color(0.58, 0.38, 0.72, 1)
+
+[resource]
+script = ExtResource("1_catalog")
+routes = Array[ExtResource("2_route")]([SubResource("RaiderTerritory"), SubResource("FortifiedCheckpoint"), SubResource("SignalDisruption")])
