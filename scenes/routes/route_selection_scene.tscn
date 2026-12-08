@@ -64,7 +64,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="JunctionNumber" type="Label" parent="RouteSelectionScreen/Margin/Layout/Header"]
-custom_minimum_size = Vector2(160, 0)
+custom_minimum_size = Vector2(230, 0)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.75, 0.82, 0.88, 1)
 theme_override_font_sizes/font_size = 18

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="TrainCarCatalog" load_steps=18 format=3]
+[gd_resource type="Resource" script_class="TrainCarCatalog" load_steps=21 format=3]
 
 [ext_resource type="Script" path="res://scripts/data/train_car_catalog.gd" id="1_catalog"]
 [ext_resource type="Script" path="res://scripts/data/train_car_data.gd" id="2_car"]
@@ -138,6 +138,34 @@ description = "A warm galley carriage for the crew."
 visual_color = Color(0.52, 0.41, 0.65, 1)
 ability_ids = Array[StringName]([&"galley_break", &"pan_toss"])
 
+[sub_resource type="Resource" id="Recruit_SignalTender"]
+script = ExtResource("2_car")
+id = &"recruit_signal_tender"
+display_name = "Signal Tender"
+category = &"utility"
+description = "A reserve service car fitted with spare pressure lines."
+visual_color = Color(0.27, 0.55, 0.51, 1)
+ability_ids = Array[StringName]([&"boiler_vent", &"salvage_steam"])
+
+[sub_resource type="Resource" id="Recruit_ArmoredCaboose"]
+script = ExtResource("2_car")
+id = &"recruit_armored_caboose"
+display_name = "Armored Caboose"
+category = &"defensive"
+description = "A reserve caboose reinforced with heavy plating."
+visual_color = Color(0.3, 0.45, 0.62, 1)
+ability_ids = Array[StringName]([&"reinforce", &"hold_the_line"])
+
+[sub_resource type="Resource" id="Recruit_ReliefCoach"]
+script = ExtResource("2_car")
+id = &"recruit_relief_coach"
+display_name = "Relief Coach"
+category = &"support"
+description = "A reserve crew carriage with a compact infirmary."
+visual_color = Color(0.58, 0.49, 0.69, 1)
+ability_ids = Array[StringName]([&"gentle_repair", &"galley_break"])
+
 [resource]
 script = ExtResource("1_catalog")
 cars = Array[ExtResource("2_car")]([SubResource("Engine_Ironclad"), SubResource("Engine_Switcher"), SubResource("Engine_Ember"), SubResource("Offense_Cannon"), SubResource("Offense_Sharpshooter"), SubResource("Offense_Ram"), SubResource("Defense_Bulwark"), SubResource("Defense_Shield"), SubResource("Defense_Bastion"), SubResource("Utility_Cargo"), SubResource("Utility_Cistern"), SubResource("Utility_Workshop"), SubResource("Support_Medic"), SubResource("Support_Repair"), SubResource("Support_Galley")])
+recruitable_cars = Array[ExtResource("2_car")]([SubResource("Recruit_SignalTender"), SubResource("Recruit_ArmoredCaboose"), SubResource("Recruit_ReliefCoach")])

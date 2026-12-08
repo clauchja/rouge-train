@@ -47,7 +47,7 @@ func _refresh() -> void:
 	var is_victory: bool = _encounter.is_finished and _encounter.outcome == &"victory"
 	var can_continue: bool = is_victory and RunState.has_next_encounter()
 	screen.present(_train, _encounter, ABILITY_CATALOG, RunState.current_route, RunState.current_encounter_index, can_continue)
-	if is_victory and not can_continue and RunState.complete_current_route():
+	if is_victory and not can_continue and RunState.complete_current_route(_encounter.player_health):
 		SceneManager.open_route_complete()
 
 

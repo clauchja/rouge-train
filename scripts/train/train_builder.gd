@@ -1,6 +1,5 @@
 extends Control
 
-const CAR_CATALOG: TrainCarCatalog = preload("res://data/cars/train_car_catalog.tres")
 const TrainDraftState = preload("res://scripts/train/train_draft.gd")
 
 @onready var selection_screen: CarSelectionScreen = $SelectionScreen
@@ -11,7 +10,7 @@ var _train_order: Array[TrainCarData] = []
 
 
 func _ready() -> void:
-	_draft = TrainDraftState.new(CAR_CATALOG.cars)
+	_draft = TrainDraftState.new(RunState.car_collection)
 	selection_screen.keep_toggled.connect(_on_keep_toggled)
 	selection_screen.reroll_requested.connect(_on_reroll_requested)
 	selection_screen.confirm_requested.connect(_on_selection_confirmed)

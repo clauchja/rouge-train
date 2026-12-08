@@ -9,7 +9,7 @@ const ENEMY_CATALOG: EnemyCatalog = preload("res://data/enemies/enemy_catalog.tr
 func _ready() -> void:
 	screen.route_selected.connect(_on_route_selected)
 	screen.menu_requested.connect(_on_menu_requested)
-	screen.present(ROUTE_CATALOG.routes, ENEMY_CATALOG, RunState.junction_number)
+	screen.present(ROUTE_CATALOG.routes, ENEMY_CATALOG, RunState.junction_number, RunState.scrap)
 
 
 func _on_route_selected(route_id: StringName) -> void:

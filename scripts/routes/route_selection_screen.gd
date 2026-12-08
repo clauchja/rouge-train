@@ -8,8 +8,8 @@ signal menu_requested
 @onready var route_cards: HBoxContainer = $Margin/Layout/RouteCards
 
 
-func present(routes: Array[RouteData], enemy_catalog: EnemyCatalog, junction_number: int) -> void:
-	junction_label.text = "JUNCTION %d" % junction_number
+func present(routes: Array[RouteData], enemy_catalog: EnemyCatalog, junction_number: int, scrap: int) -> void:
+	junction_label.text = "JUNCTION %d   •   SCRAP %d" % [junction_number, scrap]
 	_clear_cards()
 	for route in routes:
 		route_cards.add_child(_make_route_card(route, enemy_catalog))
